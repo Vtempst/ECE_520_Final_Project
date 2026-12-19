@@ -19,9 +19,9 @@
 *.gen/sources_1/*
 !*.gen/sources_1/bd/
 *.gen/sources_1/bd/*
-!*.gen/sources_1/bd/int_gen_bd_gg/
-*.gen/sources_1/bd/int_gen_bd_gg/*
-!*.gen/sources_1/bd/int_gen_bd_gg/hdl/
+!*.gen/sources_1/bd/object_Tracker_system/
+*.gen/sources_1/bd/object_Tracker_system*
+!*.gen/sources_1/bd/object_Tracker_system/hdl/
 
 # Incremental synthesis checkpoint
 *.srcs/utils_1/

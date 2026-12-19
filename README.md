@@ -343,23 +343,28 @@ A green bounding box encloses the red circle and in the center is a small white 
 Using the serial terminal, read and write commands are tested.
 
 The following commands can be selected:
-1. Track Red
-2. Track Green
-3. Track Blue
-4. Track Yellow
-5. Track Cyan
-6. Track Magenta
-7. Set Custom RGB Thresholds
-8. Enable Tracker
-9. Disable Tracker
-10. Enable Overlay
-11. Disable Overlay
-12. Capture Snapshot
-13. Continuous Tracking Results
-14. Display Current Configuration
-15. Restore Default Configuration
-16. Display Hardware Status
-17. Display Menu
+
+| Command | Description |
+| :--- | :--- |
+| 1 | Track Red |
+| 2 | Track Green |
+| 3 | Track Blue |
+| 4 | Track Yellow |
+| 5 | Track Cyan |
+| 6 | Track Magenta |
+| 7 | Set Custom RGB Thresholds |
+| 8 | Enable Tracker |
+| 9 | Disable Tracker |
+| A | Enable Overlay |
+| B | Disable Overlay |
+| C | Capture Snapshot |
+| D | Continuous Tracking Results |
+| E | Display Current Configuration |
+| F | Restore Default Configuration |
+| G | Display Hardware Status |
+| R | Reconnect / Reapply Configuration |
+| M | Display Menu |
+| Q | Exit Application |
 
 ## Known Issues or Limitations
 
@@ -372,3 +377,5 @@ The following commands can be selected:
 - calculated center represents the midpoint of the bounding box, not the actual center of the detected object
 
 ## References
+
+None
