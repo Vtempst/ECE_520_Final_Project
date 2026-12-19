@@ -70,3 +70,7 @@ xsim.dir/
 *.elf
 *.o
 *.d
+
+# Generated Zynq PS initialization files
+ps7_init.*
+ps7_init_gpl.*
