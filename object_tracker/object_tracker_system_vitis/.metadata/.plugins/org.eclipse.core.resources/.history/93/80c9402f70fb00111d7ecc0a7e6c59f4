@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="object_tracker_system_app" location="C:/Users/gilst/Documents/FPGAProject/object_tracker/object_tracker_system_vitis/object_tracker_system_app" platform="C:/Users/gilst/Documents/FPGAProject/object_tracker/object_tracker_system_vitis/object_tracker_system_plat/export/object_tracker_system_plat/object_tracker_system_plat.xpfm" platformUID="xilinx:zybo-z7-10::0.0(custom)" systemProject="object_tracker_system_app_system" sysConfig="object_tracker_system_plat" runtime="C/C++" cpu="standalone_domain" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="a366d3da4b01d41443ed45e0f7b3300b">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.412854907">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1495853833" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

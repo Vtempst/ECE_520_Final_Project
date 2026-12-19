@@ -1,0 +1,116 @@
+{
+  "schema": "xilinx.com:schema:json_instance:1.0",
+  "ip_inst": {
+    "xci_name": "object_tracker_system_object_tracker_top_0_0",
+    "cell_name": "object_tracker_top_0",
+    "component_reference": "xilinx.com:module_ref:object_tracker_top:1.0",
+    "ip_revision": "1",
+    "gen_directory": "../../../../../../object_tracker.gen/sources_1/bd/object_tracker_system/ip/object_tracker_system_object_tracker_top_0_0",
+    "parameters": {
+      "component_parameters": {
+        "H_ACTIVE": [ { "value": "1280", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "V_ACTIVE": [ { "value": "720", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "VSYNC_POLARITY": [ { "value": "\"1\"", "resolve_type": "user", "format": "bitString", "usage": "all" } ],
+        "CROSSHAIR_SIZE": [ { "value": "5", "resolve_type": "user", "format": "long", "usage": "all" } ],
+        "BOX_COLOR": [ { "value": "0x00FF00", "resolve_type": "user", "format": "bitString", "usage": "all" } ],
+        "CROSSHAIR_COLOR": [ { "value": "0xFFFFFF", "resolve_type": "user", "format": "bitString", "usage": "all" } ],
+        "Component_Name": [ { "value": "object_tracker_system_object_tracker_top_0_0", "resolve_type": "user", "usage": "all" } ]
+      },
+      "model_parameters": {
+        "H_ACTIVE": [ { "value": "1280", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "V_ACTIVE": [ { "value": "720", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "VSYNC_POLARITY": [ { "value": "\"1\"", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
+        "CROSSHAIR_SIZE": [ { "value": "5", "resolve_type": "generated", "format": "long", "usage": "all" } ],
+        "BOX_COLOR": [ { "value": "0x00FF00", "resolve_type": "generated", "format": "bitString", "usage": "all" } ],
+        "CROSSHAIR_COLOR": [ { "value": "0xFFFFFF", "resolve_type": "generated", "format": "bitString", "usage": "all" } ]
+      },
+      "project_parameters": {
+        "ARCHITECTURE": [ { "value": "zynq" } ],
+        "BASE_BOARD_PART": [ { "value": "digilentinc.com:zybo-z7-10:part0:1.2" } ],
+        "BOARD_CONNECTIONS": [ { "value": "" } ],
+        "DEVICE": [ { "value": "xc7z010" } ],
+        "PACKAGE": [ { "value": "clg400" } ],
+        "PREFHDL": [ { "value": "VERILOG" } ],
+        "SILICON_REVISION": [ { "value": "" } ],
+        "SIMULATOR_LANGUAGE": [ { "value": "MIXED" } ],
+        "SPEEDGRADE": [ { "value": "-1" } ],
+        "STATIC_POWER": [ { "value": "" } ],
+        "TEMPERATURE_GRADE": [ { "value": "" } ]
+      },
+      "runtime_parameters": {
+        "IPCONTEXT": [ { "value": "IP_Integrator" } ],
+        "IPREVISION": [ { "value": "1" } ],
+        "MANAGED": [ { "value": "TRUE" } ],
+        "OUTPUTDIR": [ { "value": "../../../../../../object_tracker.gen/sources_1/bd/object_tracker_system/ip/object_tracker_system_object_tracker_top_0_0" } ],
+        "SELECTEDSIMMODEL": [ { "value": "" } ],
+        "SHAREDDIR": [ { "value": "../../ipshared" } ],
+        "SWVERSION": [ { "value": "2023.1" } ],
+        "SYNTHESISFLOW": [ { "value": "OOC_HIERARCHICAL" } ]
+      }
+    },
+    "boundary": {
+      "ports": {
+        "pixel_clk": [ { "direction": "in" } ],
+        "rst_n": [ { "direction": "in" } ],
+        "rgb_in": [ { "direction": "in", "size_left": "23", "size_right": "0" } ],
+        "de_in": [ { "direction": "in" } ],
+        "vsync_in": [ { "direction": "in" } ],
+        "hsync_in": [ { "direction": "in" } ],
+        "r_min": [ { "direction": "in", "size_left": "7", "size_right": "0" } ],
+        "r_max": [ { "direction": "in", "size_left": "7", "size_right": "0" } ],
+        "g_min": [ { "direction": "in", "size_left": "7", "size_right": "0" } ],
+        "g_max": [ { "direction": "in", "size_left": "7", "size_right": "0" } ],
+        "b_min": [ { "direction": "in", "size_left": "7", "size_right": "0" } ],
+        "b_max": [ { "direction": "in", "size_left": "7", "size_right": "0" } ],
+        "tracker_en": [ { "direction": "in" } ],
+        "overlay_en": [ { "direction": "in" } ],
+        "rgb_out": [ { "direction": "out", "size_left": "23", "size_right": "0" } ],
+        "de_out": [ { "direction": "out" } ],
+        "vsync_out": [ { "direction": "out" } ],
+        "hsync_out": [ { "direction": "out" } ],
+        "x_min": [ { "direction": "out", "size_left": "10", "size_right": "0" } ],
+        "x_max": [ { "direction": "out", "size_left": "10", "size_right": "0" } ],
+        "y_min": [ { "direction": "out", "size_left": "9", "size_right": "0" } ],
+        "y_max": [ { "direction": "out", "size_left": "9", "size_right": "0" } ],
+        "object_valid": [ { "direction": "out" } ],
+        "x_center": [ { "direction": "out", "size_left": "10", "size_right": "0" } ],
+        "y_center": [ { "direction": "out", "size_left": "9", "size_right": "0" } ],
+        "center_valid": [ { "direction": "out" } ],
+        "frame_count": [ { "direction": "out", "size_left": "31", "size_right": "0" } ],
+        "pixel_result_valid": [ { "direction": "out" } ]
+      },
+      "interfaces": {
+        "rst_n": {
+          "vlnv": "xilinx.com:signal:reset:1.0",
+          "abstraction_type": "xilinx.com:signal:reset_rtl:1.0",
+          "mode": "slave",
+          "parameters": {
+            "POLARITY": [ { "value": "ACTIVE_LOW", "value_src": "constant", "value_permission": "bd_and_user", "usage": "all" } ],
+            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
+          },
+          "port_maps": {
+            "RST": [ { "physical_name": "rst_n" } ]
+          }
+        },
+        "pixel_clk": {
+          "vlnv": "xilinx.com:signal:clock:1.0",
+          "abstraction_type": "xilinx.com:signal:clock_rtl:1.0",
+          "mode": "slave",
+          "parameters": {
+            "FREQ_HZ": [ { "value": "100000000", "value_permission": "bd_and_user", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "FREQ_TOLERANCE_HZ": [ { "value": "0", "value_permission": "bd_and_user", "resolve_type": "generated", "format": "long", "is_ips_inferred": true, "is_static_object": false } ],
+            "PHASE": [ { "value": "0.0", "value_permission": "bd_and_user", "resolve_type": "generated", "format": "float", "is_ips_inferred": true, "is_static_object": false } ],
+            "CLK_DOMAIN": [ { "value": "object_tracker_system_dvi2rgb_0_0_PixelClk", "value_src": "default_prop", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_BUSIF": [ { "value": "", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_PORT": [ { "value": "", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "ASSOCIATED_RESET": [ { "value": "", "value_permission": "bd_and_user", "resolve_type": "generated", "is_ips_inferred": true, "is_static_object": false } ],
+            "INSERT_VIP": [ { "value": "0", "resolve_type": "user", "format": "long", "usage": "simulation.rtl", "is_ips_inferred": true, "is_static_object": false } ]
+          },
+          "port_maps": {
+            "CLK": [ { "physical_name": "pixel_clk" } ]
+          }
+        }
+      }
+    }
+  }
+}

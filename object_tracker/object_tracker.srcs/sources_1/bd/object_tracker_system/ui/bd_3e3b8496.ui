@@ -1,0 +1,81 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.89946",
+   "Default View_TopLeft":"-95,567",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 8 -x 2740 -y 1180 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 8 -x 2740 -y 1210 -defaultsOSRD
+preplace port hdmi_rx_ddc -pg 1 -lvl 8 -x 2740 -y 760 -defaultsOSRD
+preplace port hdmi_tx -pg 1 -lvl 8 -x 2740 -y 230 -defaultsOSRD
+preplace port hdmi_rx -pg 1 -lvl 0 -x 0 -y 710 -defaultsOSRD
+preplace portBus hdmi_rx_hpd -pg 1 -lvl 8 -x 2740 -y 1070 -defaultsOSRD
+preplace inst dvi2rgb_0 -pg 1 -lvl 3 -x 1150 -y 740 -defaultsOSRD
+preplace inst rgb2dvi_0 -pg 1 -lvl 7 -x 2590 -y 230 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 1 -x 220 -y 1250 -defaultsOSRD
+preplace inst proc_sys_reset_0 -pg 1 -lvl 2 -x 640 -y 1070 -defaultsOSRD
+preplace inst util_vector_logic_0 -pg 1 -lvl 6 -x 2290 -y 820 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -x 220 -y 1410 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 6 -x 2290 -y 1130 -defaultsOSRD
+preplace inst rgb_channel_converter_0 -pg 1 -lvl 4 -x 1530 -y 640 -defaultsOSRD
+preplace inst rgb_channel_converter_1 -pg 1 -lvl 6 -x 2290 -y 150 -defaultsOSRD
+preplace inst object_tracker_top_0 -pg 1 -lvl 5 -x 1890 -y 280 -defaultsOSRD
+preplace inst object_tracker_contr_0 -pg 1 -lvl 3 -x 1150 -y 230 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 2 -x 640 -y 850 -defaultsOSRD
+preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 220 -y 870 -defaultsOSRD
+preplace inst pixel_reset_controll_0 -pg 1 -lvl 2 -x 640 -y 460 -defaultsOSRD
+preplace netloc dvi2rgb_0_PixelClk 1 1 6 460 550 840 590 1330 150 1730 80 NJ 80 2450J
+preplace netloc dvi2rgb_0_aPixelClkLckd 1 1 5 470 540 860 600 1310 820 NJ 820 NJ
+preplace netloc dvi2rgb_0_vid_pData 1 3 1 1380J 640n
+preplace netloc dvi2rgb_0_vid_pHSync 1 3 2 1370J 250 N
+preplace netloc dvi2rgb_0_vid_pVDE 1 2 3 880 580 1350 220 1700
+preplace netloc dvi2rgb_0_vid_pVSync 1 2 3 920 540 1360 230 N
+preplace netloc object_tracker_contr_0_b_max_pixel 1 3 2 NJ 300 1660
+preplace netloc object_tracker_contr_0_b_min_pixel 1 3 2 NJ 280 1670
+preplace netloc object_tracker_contr_0_g_max_pixel 1 3 2 NJ 260 1700
+preplace netloc object_tracker_contr_0_g_min_pixel 1 3 2 NJ 240 1720
+preplace netloc object_tracker_contr_0_overlay_en_pixel 1 3 2 NJ 180 1680
+preplace netloc object_tracker_contr_0_r_max_pixel 1 3 2 1320J 210 1660
+preplace netloc object_tracker_contr_0_r_min_pixel 1 3 2 1340J 270 N
+preplace netloc object_tracker_contr_0_tracker_en_pixel 1 3 2 NJ 160 1710
+preplace netloc object_tracker_top_0_center_valid 1 2 4 990 460 NJ 460 1660J 470 2070
+preplace netloc object_tracker_top_0_de_out 1 5 2 2130 90 2440J
+preplace netloc object_tracker_top_0_frame_count 1 2 4 910 550 NJ 550 NJ 550 2060
+preplace netloc object_tracker_top_0_hsync_out 1 5 2 N 210 NJ
+preplace netloc object_tracker_top_0_object_valid 1 2 4 900 560 NJ 560 NJ 560 2130
+preplace netloc object_tracker_top_0_pixel_result_valid 1 2 4 980 480 NJ 480 NJ 480 2050
+preplace netloc object_tracker_top_0_rgb_out 1 5 1 N 150
+preplace netloc object_tracker_top_0_vsync_out 1 5 2 2130 230 NJ
+preplace netloc object_tracker_top_0_x_center 1 2 4 890 570 NJ 570 NJ 570 2110
+preplace netloc object_tracker_top_0_x_max 1 2 4 970 490 NJ 490 NJ 490 2040
+preplace netloc object_tracker_top_0_x_min 1 2 4 960 500 NJ 500 NJ 500 2120
+preplace netloc object_tracker_top_0_y_center 1 2 4 930 530 NJ 530 NJ 530 2080
+preplace netloc object_tracker_top_0_y_max 1 2 4 940 520 NJ 520 NJ 520 2090
+preplace netloc object_tracker_top_0_y_min 1 2 4 950 510 NJ 510 NJ 510 2100
+preplace netloc pixel_reset_controll_0_pixel_rst_n 1 2 3 870 470 1310J 170 NJ
+preplace netloc proc_sys_reset_0_peripheral_reset 1 2 1 900 750n
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 20 760 410 370 850
+preplace netloc processing_system7_0_FCLK_CLK1 1 1 2 440 730 N
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 2 30 770 430
+preplace netloc rgb_channel_converter_0_rgb_out 1 4 1 1690 190n
+preplace netloc rgb_channel_converter_1_rgb_out 1 6 1 2430J 150n
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 2 450 380 820
+preplace netloc util_vector_logic_0_Res 1 6 1 2430 270n
+preplace netloc xlconstant_0_dout 1 1 2 450 970 980
+preplace netloc xlconstant_1_dout 1 1 7 470 1180 NJ 1180 NJ 1180 NJ 1180 2050J 1200 2430 1070 NJ
+preplace netloc TMDS_0_1 1 0 3 NJ 710 NJ 710 NJ
+preplace netloc dvi2rgb_0_DDC 1 3 5 NJ 760 NJ 760 NJ 760 NJ 760 NJ
+preplace netloc processing_system7_0_DDR 1 1 7 NJ 1190 NJ 1190 NJ 1190 NJ 1190 NJ 1190 2450J 1180 NJ
+preplace netloc processing_system7_0_FIXED_IO 1 1 7 NJ 1210 NJ 1210 NJ 1210 NJ 1210 NJ 1210 NJ 1210 NJ
+preplace netloc processing_system7_0_M_AXI_GP0 1 1 1 420 790n
+preplace netloc ps7_0_axi_periph_M00_AXI 1 2 1 810 60n
+preplace netloc rgb2dvi_0_TMDS 1 7 1 NJ 230
+levelinfo -pg 1 0 220 640 1150 1530 1890 2290 2590 2740
+pagesize -pg 1 -db -bbox -sgen -100 0 2910 1470
+"
+}
+{
+   "da_axi4_cnt":"1",
+   "da_ps7_cnt":"1"
+}
